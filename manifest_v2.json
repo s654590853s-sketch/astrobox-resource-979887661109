@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "979887661109",
+    "restype": "watchface",
+    "name": "玄仪 · 星晷夜山",
+    "description": "玄仪 · 星晷夜山｜为 REDMI Watch 5 制作的原创国风表盘。\n\n以星晷、星轨与墨色远山为底，暖铜与玉青点缀。底图每两小时切换一次，共 12 个时段：日出与日落改变星晷盘位，白昼到夜色渐变，山脊也随之变化。\n\n顶部圆环弧长表示电量；日期下方显示天气图标；底部为心率读数。时间、日期、星期与心率均为动态数据源。\n\nAOD 使用同时段底图的降亮版本，保留暗色仪标、时间、日期与星期，不显示电量进度、天气与心率。\n\n当前版本支持 REDMI Watch 5（432×514）。其他设备暂未适配。",
+    "preview": [
+      "media/preview-01-normal.webp",
+      "media/preview-02-sunrise-0600.webp",
+      "media/preview-03-sunset-1800.webp",
+      "media/preview-04-aod.webp"
+    ],
+    "icon": "media/astrobox-icon-480.webp",
+    "cover": "media/astrobox-cover-1200x800.jpg",
+    "author": [
+      {
+        "name": "MicSunnyX1",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/xuanyi-v3-redmi-watch5.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
